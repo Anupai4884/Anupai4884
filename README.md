@@ -1,16 +1,16 @@
 ## Hi there 👋
 
-<!--
-**Anupai4884/Anupai4884** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Anurag Pai, a cyber security engineer based in India.
 
-Here are some ideas to get you started:
+Skills
+- Cyber Attack Awareness
+- Ethical Hacking (Basics)
+- Vulnerability Assessment
+- Team Building
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently Learning
+- Advance Web Exploitation
+- Privilege Escalation
+- Security Certifications Preparation
+
+Thanks for visiting my profile
